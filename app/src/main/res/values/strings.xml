@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">AI Studio</string>
+    <string name="studio_tagline">All-in-One Creative &amp; Developer Suite</string>
+    <string name="powered_by_gemini">Powered by Gemini AI</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_history">Saved Projects</string>
+    <string name="nav_open_menu">Open navigation drawer</string>
+    <string name="nav_back">Navigate back</string>
+    <string name="action_generate">Generate</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_save">Save Project</string>
+    <string name="action_download">Download</string>
+    <string name="action_share">Share</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_load_sample">Sample Input</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="project_saved">Saved to local projects</string>
+    <string name="export_success">File downloaded successfully</string>
+</resources>

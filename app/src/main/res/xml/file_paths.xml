@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="video_renders" path="video_renders/" />
+    <files-path name="video_clips" path="video_clips/" />
+    <files-path name="video_audio" path="video_audio/" />
+</paths>

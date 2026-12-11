@@ -1,0 +1,6 @@
+{
+  "name": "AI Studio",
+  "description": "All-in-one AI creative studio featuring chat, story and documentary script writing, image and thumbnail prompts, YouTube SEO, translation, voiceover scripts, and code assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
