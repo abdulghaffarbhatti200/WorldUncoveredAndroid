@@ -111,10 +111,7 @@ dependencies {
   implementation(libs.androidx.room.runtime)
 
   implementation(libs.firebase.ai)
-  implementation(libs.firebase.appcheck.recaptcha)
   implementation(libs.firebase.appcheck.debug)
-
-  // Firebase App Check - Play Integrity
   implementation("com.google.firebase:firebase-appcheck-playintegrity")
 
   implementation(libs.kotlinx.coroutines.android)
